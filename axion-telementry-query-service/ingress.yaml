@@ -4,7 +4,7 @@ metadata:
   name: axion-telementry-query-service-ingress
   namespace: axion
   annotations:
-    appgw.ingress.kubernetes.io/health-probe-path: "/health"
+    appgw.ingress.kubernetes.io/health-probe-path: /dashboard/summary
 spec:
   ingressClassName: azure-application-gateway
   rules:
