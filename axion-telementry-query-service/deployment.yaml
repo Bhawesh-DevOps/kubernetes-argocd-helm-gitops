@@ -22,4 +22,4 @@ spec:
               protocol: TCP
           env:
             - name: DATABASE_URL
-              value: "postgresql://mysql:Rcom%4012345@mysql12.postgres.database.azure.com:5432/postgres?sslmode=require"
+              value: postgresql://mysql:Rcom%4012345@mysql12.postgres.database.azure.com:5432/axion-data?sslmode=require
