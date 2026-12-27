@@ -2,6 +2,7 @@ apiVersion: apps/v1
 kind: Deployment
 metadata:
   name: axion-telementry-query-service
+  namespace: axion
 spec:
   replicas: 2
   selector:
@@ -13,7 +14,12 @@ spec:
         app: axion-telementry-query-service
     spec:
       containers:
-      - name: axion-telementry-query-service
-        image: bhaweshhub/axion-telemetry-query-service:latest
-        ports:
-        - containerPort: 8000
+        - name: axion-telementry-query-service
+          image: bhaweshhub/axion-telemetry-query-service:latest
+          imagePullPolicy: Always
+          ports:
+            - containerPort: 8000
+              protocol: TCP
+          env:
+            - name: DATABASE_URL
+              value: "postgresql://mysql:Rcom%4012345@mysql12.postgres.database.azure.com:5432/postgres?sslmode=require"
