@@ -15,4 +15,4 @@ spec:
           service:
             name: axion-telementry-query-service-svc
             port:
-              number: 8080
+              number: 8000

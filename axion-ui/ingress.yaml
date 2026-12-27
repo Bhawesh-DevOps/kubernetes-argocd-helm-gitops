@@ -5,8 +5,9 @@ metadata:
   labels:
     app.kubernetes.io/name: axion-ui-ingress
 spec:
+  ingressClassName: azure-application-gateway
   rules:
-  - host: app.axion-ui.com
+  - host: axion-ui.b18g24.online
     http:
       paths:
       - pathType: Prefix
