@@ -1,0 +1,18 @@
+apiVersion: networking.k8s.io/v1
+kind: Ingress
+metadata:
+  name: axion-telementry-query-service-ingress
+  labels:
+    app.kubernetes.io/name: axion-telementry-query-service-ingress
+spec:
+  rules:
+  - host: telemetry-query.axion-ui.com
+    http:
+      paths:
+      - pathType: Prefix
+        path: "/"
+        backend:
+          service:
+            name: axion-telementry-query-service-svc
+            port:
+              number: 8080

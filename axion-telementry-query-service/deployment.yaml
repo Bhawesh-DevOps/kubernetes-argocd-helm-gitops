@@ -1,0 +1,19 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: axion-telementry-query-service
+spec:
+  replicas: 2
+  selector:
+    matchLabels:
+      app: axion-telementry-query-service
+  template:
+    metadata:
+      labels:
+        app: axion-telementry-query-service
+    spec:
+      containers:
+      - name: axion-telementry-query-service
+        image: axion-telementry-query-service:latest
+        ports:
+        - containerPort: 8080

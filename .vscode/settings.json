@@ -1,0 +1,24 @@
+{
+  "workbench.iconTheme": "vs-seti",
+  "files.associations": {
+    "*.yaml": "yaml",
+    "*.yml": "yaml"
+  },
+  "[yaml]": {
+    "editor.quickSuggestions": {
+      "other": "on",
+      "comments": "off",
+      "strings": "on"
+    },
+    "editor.snippetSuggestions": "top",
+    "editor.tabCompletion": "on",
+    "editor.suggestOnTriggerCharacters": true,
+    "editor.tabSize": 2,
+    "editor.insertSpaces": true
+  },
+  "editor.semanticHighlighting.enabled": true,
+  "yaml.validate": true,
+  "yaml.hover": true,
+  "yaml.completion": true,
+  "yaml.schemaStore.enable": true
+}
